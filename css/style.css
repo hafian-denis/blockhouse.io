@@ -1,0 +1,403 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Importing component files */
+@import url('components/container.css');
+@import url('components/avatar.css');
+@import url('components/button.css');
+@import url('components/banner.css');
+@import url('components/card.css');
+@import url('components/navbar.css');
+@import url('components/utilities.css');
+
+
+
+body {
+	font-family: 'Roboto', sans-serif;
+	font-size: 18px;
+	margin: 0px;
+	background-color: #f5f5f5;
+	color: #333;
+	scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+	font-family: 'Roboto', sans-serif;
+	font-weight: bold;
+}
+
+a {
+	text-decoration: none;
+}
+
+/* Page-specific styles (sections unique to this page) */
+/* Problem Section */
+.problem-section {
+	text-align: center;
+	margin: 60px 0;
+}
+
+.problem-container {
+	display: flex;
+	gap: 30px;
+	align-items: center;
+	margin: 40px 0;
+	flex-wrap: wrap;
+}
+
+.problem-list {
+	text-align: left;
+	flex-basis: 300px;
+	flex-grow: 1;
+}
+
+.problem-list ul {
+	padding-left: 20px;
+	margin: 0;
+}
+
+.problem-list li {
+	margin: 15px 0;
+	font-size: 18px;
+}
+
+.problem-graph {
+	text-align: center;
+	flex-basis: 300px;
+	flex-grow: 1;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.problem-graph-image {
+	width: 100%;
+	max-width: 500px;
+	height: auto;
+	box-shadow: 0 10px 30px rgba(0,0,0,.2);
+	object-fit: contain;
+}
+
+/* Solution Section */
+.solution-section {
+	margin: 60px 0;
+}
+
+.solution-section p {
+	line-height: 1.8;
+	margin-bottom: 40px;
+	font-size: 18px;
+	text-align: justify;
+}
+
+/* Urgency Sections */
+.urgency-section {
+	margin: 60px 0;
+	scroll-margin-top: 100px;
+}
+
+.urgency-section h2 {
+	color: #3A4238;
+	margin-bottom: 30px;
+	text-align: center;
+}
+
+.urgency-testimonials {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+	justify-content: center;
+}
+
+.urgency-card {
+	flex-basis: 300px;
+	flex-grow: 1;
+	display: flex;
+	align-items: center;
+	gap: 20px;
+}
+
+.urgency-card .avatar {
+	flex-shrink: 0;
+	object-fit: cover;
+}
+
+.urgency-content {
+	flex-grow: 1;
+}
+
+.urgency-content h3 {
+	color: #3A4238;
+	margin-bottom: 10px;
+	font-size: 20px;
+}
+
+.urgency-quote {
+	font-style: italic;
+	font-size: 16px;
+	line-height: 1.6;
+	margin-bottom: 10px;
+	color: #333;
+}
+
+.urgency-author {
+	font-size: 14px;
+	color: #666;
+	font-weight: bold;
+	margin: 0;
+}
+
+.solution-principles {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+	margin-top: 40px;
+}
+
+.principle-card {
+	flex-basis: 250px;
+	flex-grow: 1;
+}
+
+.principle-card h3 {
+	color: #3A4238;
+	margin-bottom: 15px;
+}
+
+.principle-card p {
+	margin: 0;
+	font-size: 16px;
+	line-height: 1.6;
+	text-align: left;
+}
+
+/* UI Showcase */
+.ui-showcase {
+	margin: 60px 0;
+	text-align: left;
+}
+
+.ui-showcase h3 {
+	color: #3A4238;
+	font-size: 24px;
+	margin-bottom: 20px;
+	text-align: left;
+}
+
+.ui-description {
+	font-size: 17px;
+	line-height: 1.8;
+	color: #333;
+	margin: 0 0 30px 0;
+	text-align: left;
+}
+
+.ui-placeholder {
+	background: #f5f5f5;
+	padding: 100px 40px;
+	border-radius: 4px;
+	border: 2px dashed #ccc;
+	margin: 40px 0;
+	color: #666;
+}
+
+.ui-screenshots {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	justify-content: center;
+	align-items: center;
+	margin: 40px 0;
+	width: 100%;
+}
+
+.ui-screenshot {
+	width: 100%;
+	height: auto;
+	box-shadow: 0 10px 30px rgba(0,0,0,.2);
+	object-fit: contain;
+}
+
+/* For single screenshot (tenants) - takes full width */
+.ui-screenshots .ui-screenshot:only-child {
+	flex-basis: 100%;
+	width: 100%;
+}
+
+/* Stakeholder Testimonials */
+.stakeholder-section {
+	margin: 60px 0;
+	scroll-margin-top: 100px;
+}
+
+.stakeholder-section h2 {
+	text-align: center;
+	margin-bottom: 40px;
+}
+
+.stakeholder-testimonials {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+}
+
+.testimonial-card {
+	flex-basis: 250px;
+	flex-grow: 1;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+}
+
+.testimonial-card .avatar {
+	margin-bottom: 20px;
+	object-fit: cover;
+}
+
+.testimonial-content h3 {
+	color: #3A4238;
+	margin-bottom: 15px;
+}
+
+.testimonial-quote {
+	font-style: italic;
+	font-size: 16px;
+	line-height: 1.6;
+	margin-bottom: 15px;
+	color: #333;
+}
+
+.testimonial-author {
+	font-size: 14px;
+	color: #666;
+	font-weight: bold;
+	margin: 0;
+}
+
+/* Happy Tenant Section */
+.happy-tenant-section {
+	margin: 60px 0;
+	text-align: center;
+}
+
+.happy-tenant-section h2 {
+	margin-bottom: 40px;
+}
+
+.happy-tenant-card {
+	display: flex;
+	align-items: center;
+	gap: 30px;
+	max-width: 800px;
+	margin: 0 auto;
+	padding: 40px;
+}
+
+.happy-tenant-card .avatar {
+	object-fit: cover;
+	flex-shrink: 0;
+}
+
+.happy-tenant-content {
+	text-align: left;
+	flex-grow: 1;
+}
+
+.happy-tenant-quote {
+	font-size: 18px;
+	line-height: 1.8;
+	font-style: italic;
+	color: #333;
+	margin-bottom: 15px;
+}
+
+.happy-tenant-author {
+	font-size: 16px;
+	color: #666;
+	font-weight: bold;
+	margin: 0;
+}
+
+/* Contact Section */
+#contact-section {
+	margin-top: 80px;
+	scroll-margin-top: 100px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 960px) {
+	/* For a screen < 960px, this CSS will be read */
+	.problem-container {
+		flex-direction: column;
+	}
+
+	.urgency-card {
+		flex-direction: column;
+		text-align: center;
+	}
+
+	.urgency-content {
+		text-align: center;
+	}
+}
+
+@media (max-width: 720px) {
+	/* For a screen < 720px, this CSS will be read */
+	.happy-tenant-card {
+		flex-direction: column;
+		text-align: center;
+	}
+
+	.happy-tenant-content {
+		text-align: center;
+	}
+
+	.solution-section p {
+		text-align: left;
+	}
+
+	.navbar {
+		top: 10px;
+		left: 50%;
+		transform: translateX(-50%);
+		padding: 10px 15px;
+	}
+
+	.nav-list {
+		gap: 10px;
+		flex-wrap: wrap;
+	}
+
+	.nav-list a {
+		font-size: 13px;
+		padding: 6px 12px;
+	}
+
+	.urgency-testimonials {
+		flex-direction: column;
+	}
+
+	.stakeholder-testimonials {
+		flex-direction: column;
+	}
+
+	.solution-principles {
+		flex-direction: column;
+	}
+}
+
+@media (max-width: 540px) {
+	/* For a screen < 540px, this CSS will be read */
+	.nav-list a {
+		font-size: 11px;
+		padding: 5px 10px;
+	}
+
+	.banner h1 {
+		font-size: 30px;
+	}
+
+	.banner h2 {
+		font-size: 20px;
+	}
+}

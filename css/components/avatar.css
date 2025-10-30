@@ -1,0 +1,24 @@
+.avatar {
+	width: 60px;
+	height: 60px;
+	object-fit: cover;
+}
+
+.avatar.img-circle {
+	border-radius: 50%;
+}
+
+.avatar.avatar-small {
+	width: 60px;
+	height: 60px;
+}
+
+.avatar.avatar-medium {
+	width: 100px;
+	height: 100px;
+}
+
+.avatar.avatar-large {
+	width: 150px;
+	height: 150px;
+}
